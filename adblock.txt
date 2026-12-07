@@ -1,6 +1,6 @@
 [Adblock Plus 1.1]
 ! Title: Extra AdBlock List
-! Version: 1796569259
+! Version: 1796655656
 ! Number of rules: 417
 !
 ||*.alibaba^
