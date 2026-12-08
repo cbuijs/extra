@@ -1,7 +1,7 @@
 [Adblock Plus 1.1]
 ! Title: Extra AdBlock List
-! Version: 1796655656
-! Number of rules: 417
+! Version: 1796742058
+! Number of rules: 419
 !
 ||*.alibaba^
 ||square.ca^
@@ -262,6 +262,7 @@
 ||huronews.com^
 ||luronews.com^
 ||selornews.com^
+||guesswhatnews.com^
 ||shockynews.com^
 ||lootynews.com^
 ||revenuecat.com^
@@ -415,6 +416,7 @@
 ||*.alipay^
 ||square.ly^
 ||musical.ly^
+||onion.ly^
 ||lazada.com.my^
 ||vk.company^
 ||uw0.xyz^
