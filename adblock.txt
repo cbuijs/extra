@@ -1,7 +1,7 @@
 [Adblock Plus 1.1]
 ! Title: Extra AdBlock List
-! Version: 1797692463
-! Number of rules: 419
+! Version: 1797778865
+! Number of rules: 418
 !
 ||*.alibaba^
 ||square.ca^
@@ -399,7 +399,6 @@
 ||musical.ly.edgekey.net^
 ||bytedance.map.fastly.net^
 ||twitch.map.fastly.net^
-||kidoz.net^
 ||onion.pet^
 ||sqap.pt^
 ||square.com.au^
