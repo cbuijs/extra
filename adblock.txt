@@ -1,7 +1,7 @@
 [Adblock Plus 1.1]
 ! Title: Extra AdBlock List
-! Version: 1798038061
-! Number of rules: 419
+! Version: 1798124460
+! Number of rules: 418
 !
 ||*.alibaba^
 ||square.ca^
@@ -235,7 +235,6 @@
 ||hemaos.com^
 ||haltdos.com^
 ||tcdnos.com^
-||ibytedtos.com^
 ||vk-apps.com^
 ||9apps.com^
 ||tiny-vps.com^
