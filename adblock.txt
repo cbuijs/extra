@@ -1,7 +1,7 @@
 [Adblock Plus 1.1]
 ! Title: Extra AdBlock List
-! Version: 1798642860
-! Number of rules: 416
+! Version: 1798729239
+! Number of rules: 440
 !
 ||*.alibaba^
 ||square.ca^
@@ -12,6 +12,7 @@
 ||t-online.de^
 ||truepublish.de^
 ||ele.me^
+||cashstaging.me^
 ||moeking.me^
 ||cash.me^
 ||vk.me^
@@ -41,6 +42,7 @@
 ||torrent.eu.org^
 ||lazada.sg^
 ||lazada.com.ph^
+||onion.sh^
 ||lazada.co.th^
 ||qwenlm.ai^
 ||qwen.ai^
@@ -69,12 +71,15 @@
 ||hichina.com^
 ||proximabeta.com^
 ||ucweb.com^
+||newrelic.com^
 ||tencentmusic.com^
 ||alibaba-inc.com^
 ||aliyun-inc.com^
 ||ancbfvvc.com^
+||ubembed.com^
 ||alibabaued.com^
 ||alikmd.com^
+||clevertap-prod.com^
 ||sumogroupltd.com^
 ||alibabacloud.com^
 ||qcloud.com^
@@ -82,11 +87,13 @@
 ||bytedance.com^
 ||tlivesource.com^
 ||gaode.com^
+||amplitude.com^
 ||weixinbridge.com^
 ||tbcache.com^
 ||paike.com^
 ||iterable.com^
 ||pubgmobile.com^
+||metrics.apple.com^
 ||dreamswelcome.com^
 ||ringofelysiumonline.com^
 ||qzone.com^
@@ -103,6 +110,7 @@
 ||vkontakte.com^
 ||vkuserlive.com^
 ||aliyundrive.com^
+||bugsnag.com^
 ||ibyteimg.com^
 ||kgimg.com^
 ||aliimg.com^
@@ -114,10 +122,12 @@
 ||tangping.com^
 ||fanxing.com^
 ||alipaylog.com^
+||scorecardresearch.com^
 ||aliresearch.com^
 ||goofish.com^
 ||paypai.com^
 ||opchatgptai.com^
+||adbkwai.com^
 ||eckwai.com^
 ||ecukwai.com^
 ||adukwai.com^
@@ -158,6 +168,7 @@
 ||hzshudian.com^
 ||qqzaixian.com^
 ||fanhuan.com^
+||sentry-cdn.com^
 ||elemecdn.com^
 ||squarecdn.com^
 ||tiktokcdn.com.c.worldfcdn.com^
@@ -211,6 +222,7 @@
 ||squareoffer.com^
 ||nyaatracker.com^
 ||research-scanner.com^
+||statcounter.com^
 ||squareregister.com^
 ||alibabadoctor.com^
 ||mdotlabs.com^
@@ -222,9 +234,11 @@
 ||aliyuncs.com^
 ||squareinvoices.com^
 ||aligames.com^
+||firebaselogging-pa.googleapis.com^
 ||firebaseperusertopics-pa.googleapis.com^
 ||firebaseremoteconfig.googleapis.com^
 ||firebaseinstallations.googleapis.com^
+||ravenjs.com^
 ||tindersparks.com^
 ||hsforms.com^
 ||alibabadns.com^
@@ -235,6 +249,7 @@
 ||hemaos.com^
 ||haltdos.com^
 ||tcdnos.com^
+||ibytedtos.com^
 ||vk-apps.com^
 ||9apps.com^
 ||tiny-vps.com^
@@ -251,7 +266,9 @@
 ||loopanews.com^
 ||lycheenews.com^
 ||sifenews.com^
+||gofenews.com^
 ||deeginews.com^
+||lookinews.com^
 ||rookinews.com^
 ||dorimnews.com^
 ||jemonews.com^
@@ -317,8 +334,10 @@
 ||payservice.io^
 ||juicer.io^
 ||privacymanager.io^
+||siteimproveanalytics.io^
 ||myendpoint.io^
 ||vkpay.io^
+||sentry.io^
 ||daraz.io^
 ||gcore.pro^
 ||ddurl.to^
@@ -343,11 +362,14 @@
 ||i2p.rocks^
 ||appcenter.ms^
 ||aliexpress.us^
+||onion.ws^
 ||trck.at^
 ||we.chat^
+||onion.direct^
 ||ali213.net^
 ||2o7.net^
 ||yottaa.net^
+||nr-data.net^
 ||slatic.net^
 ||twitchsvc.net^
 ||proxad.net^
@@ -376,6 +398,7 @@
 ||vkuservideo.net^
 ||vkuseraudio.net^
 ||geti2p.net^
+||imtmp.net^
 ||vkuser.net^
 ||peramor.net^
 ||tcdnos.net^
@@ -416,6 +439,7 @@
 ||onion.ly^
 ||lazada.com.my^
 ||vk.company^
+||onion.city^
 ||uw0.xyz^
 ||block.xyz^
 ||nixnet.xyz^
